@@ -1,0 +1,6 @@
+file '/mnt/data/harshit-arushi-v3/vidslides/clip01.mp4'
+file '/mnt/data/harshit-arushi-v3/vidslides/clip02.mp4'
+file '/mnt/data/harshit-arushi-v3/vidslides/clip03.mp4'
+file '/mnt/data/harshit-arushi-v3/vidslides/clip04.mp4'
+file '/mnt/data/harshit-arushi-v3/vidslides/clip05.mp4'
+file '/mnt/data/harshit-arushi-v3/vidslides/clip06.mp4'
